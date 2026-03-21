@@ -9,7 +9,7 @@ Currently focused on expanding my knowledge in cloud computing, especially Micro
 - **Operating Systems:** Ubuntu Server, Windows, Linux
 - **Cloud:** Microsoft Azure & AWS
 - **Version Control:** Git, GitHub
-- **CRM & Help Desk:** Salesforce, Helpshift, Ticketing systems
+- **CRM & Help Desk:** Salesforce, Helpshift, Jira
 
 ### 📚 Certifications:
 - Microsoft Certified: Azure Fundamentals (AZ-900)
