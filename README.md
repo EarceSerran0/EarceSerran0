@@ -1,6 +1,6 @@
 # Hi, I'm Esteban Arce Serrano 👋
 
-## 💻 Systems Engineering Student | Bilingual Technical Support | Cloud Enthusiast</br>
+## 💻 Systems Engineering Student | Bilingual IT Support | Cloud Enthusiast</br>
 
 Currently focused on expanding my knowledge in cloud computing, especially Microsoft Azure, and actively seeking opportunities to grow in this area</br>
 
