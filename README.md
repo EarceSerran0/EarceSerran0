@@ -38,7 +38,7 @@ Outside of work and university, I maintain a Proxmox homelab to experiment with 
 | Microsoft Certified: Azure Administrator Associate (AZ-104) | Certified |
 | GitHub Foundations | Certified |
 | Scrum Fundamentals Certified (SFC) | Certified |
-| Cisco IT Essentials: PC Hardware and Software | Training completed |
+| Cisco IT Essentials: PC Hardware and Software | Certified |
 | Cisco CCNA 1 & 2 | Coursework |
 
 ## 💻 Tech Stack
